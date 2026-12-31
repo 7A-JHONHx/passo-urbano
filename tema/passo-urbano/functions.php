@@ -1,7 +1,7 @@
 <?php
 if(!defined('ABSPATH'))exit;
 add_action('after_setup_theme',function(){add_theme_support('title-tag');add_theme_support('post-thumbnails');add_theme_support('woocommerce');add_theme_support('html5',['search-form','style','script']);});
-add_action('wp_enqueue_scripts',function(){$u=get_template_directory_uri();wp_enqueue_style('passo-bootstrap',$u.'/vendor/bootstrap.min.css',[],'5.3.8');wp_enqueue_style('passo-theme',get_stylesheet_uri(),['passo-bootstrap'],'1.0.0');wp_enqueue_script('passo-bootstrap',$u.'/vendor/bootstrap.bundle.min.js',[],'5.3.8',true);wp_enqueue_script('passo-catalog',$u.'/catalog.js',['passo-bootstrap'],'1.0.0',true);});
+add_action('wp_enqueue_scripts',function(){$u=get_template_directory_uri();wp_enqueue_style('passo-bootstrap',$u.'/vendor/bootstrap.min.css',[],'5.3.8');wp_enqueue_style('passo-theme',get_stylesheet_uri(),['passo-bootstrap'],'2.0.0');wp_enqueue_script('passo-bootstrap',$u.'/vendor/bootstrap.bundle.min.js',[],'5.3.8',true);wp_enqueue_script('passo-catalog',$u.'/catalog.js',['passo-bootstrap'],'2.0.0',true);});
 add_filter('woocommerce_is_purchasable','__return_false',99);
 add_filter('woocommerce_variation_is_purchasable','__return_false',99);
 add_action('template_redirect',function(){if(function_exists('is_cart')&&(is_cart()||is_checkout())){wp_safe_redirect(home_url('/#catalogo'));exit;}});
