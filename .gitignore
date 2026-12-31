@@ -1,0 +1,10 @@
+runtime/
+wp-content/uploads/
+wp-content/database/
+wp-config.php
+*.sqlite*
+*.db
+.env
+.env.*
+*.zip
+

@@ -1,0 +1,58 @@
+[
+  [
+    "Tênis Urban Branco",
+    [
+      "feminino",
+      "masculino"
+    ],
+    "Urbana",
+    "36,37,38,39,40,41,42",
+    "Visual clássico e leve para o dia a dia.",
+    "149.90",
+    "urban.jpg"
+  ],
+  [
+    "Tênis Motion Runner",
+    [
+      "masculino"
+    ],
+    "Move",
+    "38,39,40,41,42,43",
+    "Design esportivo com visual moderno.",
+    "199.90",
+    "runner.jpg"
+  ],
+  [
+    "Sandália Sol Caramelo",
+    [
+      "feminino"
+    ],
+    "Sol",
+    "34,35,36,37,38,39",
+    "Estilo casual com tiras e acabamento delicado.",
+    "89.90",
+    "sandals.jpg"
+  ],
+  [
+    "Tênis Mini Lilás",
+    [
+      "infantil"
+    ],
+    "Mini",
+    "25,26,27,28,29,30,31,32",
+    "Modelo colorido para os pequenos.",
+    "109.90",
+    "kids.jpg"
+  ],
+  [
+    "Mocassim Essencial",
+    [
+      "masculino"
+    ],
+    "Essencial",
+    "37,38,39,40,41,42,43",
+    "Modelo casual de visual sofisticado.",
+    "179.90",
+    "loafer.jpg"
+  ]
+]
